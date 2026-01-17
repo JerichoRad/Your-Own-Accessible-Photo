@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="addTabIndex()">
+
+<h1>Interactive Photo Gallery</h1>
+
+<div class="gallery">
+  <img src="https://picsum.photos/id/1011/200"
+       alt="Mountain landscape"
+       onmouseover="showAlt(this)"
+       onmouseleave="resetAlt(this)"
+       onfocus="showAlt(this)"
+       onblur="resetAlt(this)">
+
+  <img src="https://picsum.photos/id/1025/200"
+       alt="Dog portrait"
+       onmouseover="showAlt(this)"
+       onmouseleave="resetAlt(this)"
+       onfocus="showAlt(this)"
+       onblur="resetAlt(this)">
+
+  <img src="https://picsum.photos/id/1035/200"
+       alt="Forest path"
+       onmouseover="showAlt(this)"
+       onmouseleave="resetAlt(this)"
+       onfocus="showAlt(this)"
+       onblur="resetAlt(this)">
+
+  <img src="https://picsum.photos/id/1043/200"
+       alt="Ocean waves"
+       onmouseover="showAlt(this)"
+       onmouseleave="resetAlt(this)"
+       onfocus="showAlt(this)"
+       onblur="resetAlt(this)">
+
+  <img src="https://picsum.photos/id/1050/200"
+       alt="Desert dunes"
+       onmouseover="showAlt(this)"
+       onmouseleave="resetAlt(this)"
+       onfocus="showAlt(this)"
+       onblur="resetAlt(this)">
+
+  <img src="https://picsum.photos/id/1062/200"
+       alt="Snowy mountains"
+       onmouseover="showAlt(this)"
+       onmouseleave="resetAlt(this)"
+       onfocus="showAlt(this)"
+       onblur="resetAlt(this)">
+</div>
+
+<p id="display">Hover or focus on an image.</p>
+
+<script src="script.js"></script>
+</body>
+</html>
